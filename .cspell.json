@@ -1,0 +1,27 @@
+{
+  "version": "0.2",
+  "language": "fr",
+  "words": [],
+  "flagWords": [],
+  "ignorePaths": [
+    "node_modules/**",
+    ".git/**",
+    ".vscode/**",
+    "dist/**",
+    "build/**",
+    "coverage/**",
+    "*.lock",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    ".next/**"
+  ],
+  "allowCompoundWords": true,
+  "dictionaries": [
+    "fr-fr",
+    "html",
+    "typescript",
+    "node",
+    "npm",
+    "softwareTerms"
+  ]
+} 

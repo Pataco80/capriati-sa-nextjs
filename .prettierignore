@@ -1,2 +1,7 @@
+*.md
 README.MD
 CHANGELOG.md
+.cursorrules.md
+src/components/ui/**
+src/registry/**
+src/__registry__/**

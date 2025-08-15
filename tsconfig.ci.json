@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "skipLibCheck": false // 🔍 Active la vérification complète pour CI ou lint stricte
+  }
+}

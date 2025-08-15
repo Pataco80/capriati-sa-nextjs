@@ -9,22 +9,31 @@ end_of_line = lf
 insert_final_newline = true
 
 # Matches multiple files with brace expansion notation
-[*.{js,jsx,ts,tsx,json}]
+[*.{js,jsx,ts,tsx,json,css,scss,html,yml,yaml}]
 charset = utf-8
-indent_style = space
-indent_size = 4
+indent_style = tab
+indent_size = 2
 trim_trailing_whitespace = true
 insert_final_newline = true
 
 # Matches the exact files either package.json or .travis.yml
 [{package.json,.travis.yml}]
-indent_style = space
-indent_size = 4
+indent_style = tab
+indent_size = 2
 
 # Ignore minified JavaScript files
 [**.min.js]
 indent_style = ignore
 
-# Denote filenames that should be used as they are without any conversion
-[*.{md,html,css,scss}]
+# Markdown: 4-space indentation (note: EditorConfig ne cible pas l'intérieur des blocs ```)
+[*.md]
+indent_style = tab
+indent_size = 4
+trim_trailing_whitespace = false
+
+# Exclure les répertoires d'artefacts/registry des réglages d'indentation
+[src/registry/**]
+indent_style = unset
+
+[src/__registry__/**]
 indent_style = unset
