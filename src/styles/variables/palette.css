@@ -1,0 +1,159 @@
+:root {
+  /* --- ROUGES RADIXUI --- */
+  --red-1: #faf6f6; /* Rouge très pâle (background, hover, surface) */
+  --red-2: #faf1f0; /* Rouge très clair (background, hover) */
+  --red-3: #fae4e1; /* Rouge clair (hover, badge, surface) */
+  --red-4: #ffd4cd; /* Rouge pastel (hover, badge) */
+  --red-5: #ffc4bc; /* Rouge doux (hover, accent, badge) */
+  --red-6: #fcb3aa; /* Rouge moyen (hover, accent) */
+  --red-7: #f49e93; /* Rouge accentué (hover, accent, bouton hover) */
+  --red-8: #eb8276; /* Rouge soutenu (hover, accent fort) */
+  --red-9: #e52324; /* Rouge Capriati principal (boutons, CTA, titres) */
+  --red-10: #d6000e; /* Rouge foncé (active, focus, border) */
+  --red-11: #d0000b; /* Rouge très foncé (texte sur fond clair, accessibilité) */
+  --red-12: #681512; /* Rouge profond (texte fort, focus, border, footer) */
+
+  --red-a1: #ffe3de2b; /* Rouge alpha très pâle (overlay, surface) */
+  --red-a2: #ffc5ba2b; /* Rouge alpha clair (overlay, surface) */
+  --red-a3: #ff78612b; /* Rouge alpha moyen (overlay, hover) */
+  --red-a4: #ffd4cd; /* Rouge alpha pastel (overlay) */
+  --red-a5: #ffc4bc; /* Rouge alpha doux (overlay) */
+  --red-a6: #ff6d5a80; /* Rouge alpha accent (overlay, hover) */
+  --red-a7: #ed1d016a; /* Rouge alpha accent fort (overlay) */
+  --red-a8: #df190288; /* Rouge alpha soutenu (overlay) */
+  --red-a9: #e20102dc; /* Rouge alpha principal (overlay, border) */
+  --red-a10: #d6000e; /* Rouge alpha foncé (overlay, border) */
+  --red-a11: #d0000b; /* Rouge alpha très foncé (overlay, texte) */
+  --red-a12: #5d0300ed; /* Rouge alpha profond (overlay, texte fort) */
+
+  --red-surface: #faefeecc; /* Surface rouge translucide (cards, overlays) */
+  --red-indicator: #e52324; /* Indicateur, badge, point d'accent */
+  --red-track: #e52324; /* Track, slider, progress bar */
+
+  /* --- GRIS RADIXUI --- */
+  --gray-1: #f6f7f9; /* Gris très pâle (background général, surface) */
+  --gray-2: #f2f3f5; /* Gris très clair (background, surface, hover) */
+  --gray-3: #e8eaed; /* Gris clair (background, border, hover) */
+  --gray-4: #dfe2e6; /* Gris doux (border, surface, hover) */
+  --gray-5: #d7dbdf; /* Gris moyen (border, surface, hover) */
+  --gray-6: #cdd2d8; /* Gris accentué (border, surface) */
+  --gray-7: #c1c8ce; /* Gris accent (border, surface) */
+  --gray-8: #acb4bd; /* Gris soutenu (texte secondaire, icônes, border) */
+  --gray-9: #7c8690; /* Gris principal (texte, icônes, border) */
+  --gray-10: #727c85; /* Gris foncé (texte, border) */
+  --gray-11: #565d64; /* Gris très foncé (texte fort, titres) */
+  --gray-12: #1b2127; /* Gris profond (texte très fort, titres, footer) */
+
+  --gray-a1: #3a3b7c04; /* Gris alpha très pâle (overlay, surface) */
+  --gray-a2: #1a1b3c08; /* Gris alpha clair (overlay, surface) */
+  --gray-a3: #09183512; /* Gris alpha moyen (overlay, hover) */
+  --gray-a4: #0417351b; /* Gris alpha pastel (overlay) */
+  --gray-a5: #02192f23; /* Gris alpha doux (overlay) */
+  --gray-a6: #061d392e; /* Gris alpha accent (overlay, hover) */
+  --gray-a7: #031f363a; /* Gris alpha accent fort (overlay) */
+  --gray-a8: #0118334f; /* Gris alpha soutenu (overlay) */
+  --gray-a9: #02142881; /* Gris alpha principal (overlay, border) */
+  --gray-a10: #0213238b; /* Gris alpha foncé (overlay, border) */
+  --gray-a11: #000b14a7; /* Gris alpha très foncé (overlay, texte) */
+  --gray-a12: #01080de4; /* Gris alpha profond (overlay, texte fort) */
+
+  --gray-surface: #ffffffcc; /* Surface grise translucide (cards, overlays) */
+  --gray-indicator: #7c8690; /* Indicateur, badge, point d'accent */
+  --gray-track: #7c8690; /* Track, slider, progress bar */
+
+  /* --- BACKGROUND PRINCIPAL / CONTRAST COLOR --- */
+  --background: #f9fafb; /* Fond général (background principal) */
+  --contrast: #ffffff; /* Texte sur fond élevé (boutons primary, success, etc.) */
+
+  /* --- FEEDBACKS --- */
+  --green-9: #28a745; /* Success */
+  --green-11: #007a26; /* Success border */
+
+  --blue-9: #007bff; /* Info */
+  --blue-11: #0056b3; /* Info border */
+
+  --orange-8: #ff8c37; /* Warning */
+  --orange-10: #f26d00; /* Warning border */
+
+  --red-11: #ce2c31; /* Destructive border (use destructive shadcn variant for background) */
+}
+
+@theme palette {
+  /* Rouges */
+  --color-red-1: var(--red-1);
+  --color-red-2: var(--red-2);
+  --color-red-3: var(--red-3);
+  --color-red-4: var(--red-4);
+  --color-red-5: var(--red-5);
+  --color-red-6: var(--red-6);
+  --color-red-7: var(--red-7);
+  --color-red-8: var(--red-8);
+  --color-red-9: var(--red-9);
+  --color-red-10: var(--red-10);
+  --color-red-11: var(--red-11);
+  --color-red-12: var(--red-12);
+  --color-red-a1: var(--red-a1);
+  --color-red-a2: var(--red-a2);
+  --color-red-a3: var(--red-a3);
+  --color-red-a4: var(--red-a4);
+  --color-red-a5: var(--red-a5);
+  --color-red-a6: var(--red-a6);
+  --color-red-a7: var(--red-a7);
+  --color-red-a8: var(--red-a8);
+  --color-red-a9: var(--red-a9);
+  --color-red-a10: var(--red-a10);
+  --color-red-a11: var(--red-a11);
+  --color-red-a12: var(--red-a12);
+  --color-red-surface: var(--red-surface);
+  --color-red-indicator: var(--red-indicator);
+  --color-red-track: var(--red-track);
+
+  /* Gris */
+  --color-gray-1: var(--gray-1);
+  --color-gray-2: var(--gray-2);
+  --color-gray-3: var(--gray-3);
+  --color-gray-4: var(--gray-4);
+  --color-gray-5: var(--gray-5);
+  --color-gray-6: var(--gray-6);
+  --color-gray-7: var(--gray-7);
+  --color-gray-8: var(--gray-8);
+  --color-gray-9: var(--gray-9);
+  --color-gray-10: var(--gray-10);
+  --color-gray-11: var(--gray-11);
+  --color-gray-12: var(--gray-12);
+  --color-gray-a1: var(--gray-a1);
+  --color-gray-a2: var(--gray-a2);
+  --color-gray-a3: var(--gray-a3);
+  --color-gray-a4: var(--gray-a4);
+  --color-gray-a5: var(--gray-a5);
+  --color-gray-a6: var(--gray-a6);
+  --color-gray-a7: var(--gray-a7);
+  --color-gray-a8: var(--gray-a8);
+  --color-gray-a9: var(--gray-a9);
+  --color-gray-a10: var(--gray-a10);
+  --color-gray-a11: var(--gray-a11);
+  --color-gray-a12: var(--gray-a12);
+  --color-gray-surface: var(--gray-surface);
+  --color-gray-indicator: var(--gray-indicator);
+  --color-gray-track: var(--gray-track);
+
+  /* Background principal / Contrast color */
+  --color-background: var(--background);
+  --color-contrast: var(--contrast);
+
+  /* Feedbacks */
+  --color-success: var(--green-9);
+  --color-success-foreground: var(--contrast);
+  --color-success-border: var(--green-11);
+
+  --color-info: var(--blue-9);
+  --color-info-foreground: var(--contrast);
+  --color-info-border: var(--blue-11);
+
+  --color-warning: var(--orange-8);
+  --color-warning-foreground: var(--contrast);
+  --color-warning-border: var(--orange-10);
+
+  /* For background and text use shadcn variant destructive */
+  --color-destructive-border: var(--red-11);
+}

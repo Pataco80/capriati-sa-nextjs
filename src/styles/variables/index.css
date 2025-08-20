@@ -1,0 +1,5 @@
+/* variables/index.css */
+/* ——— layer base for variables ——— */
+@import './palette.css';
+@import './shadcn.css';
+@import './fluid-variables.css';
