@@ -1,0 +1,6 @@
+{
+  "editor": {
+    "formatOnSave": false,
+    "defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
